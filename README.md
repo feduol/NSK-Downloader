@@ -1,8 +1,8 @@
 # NSK Downloader
 
-NSK Downloader is a desktop application for accessing freely available, public-domain images that the **National and University Library in Zagreb (NSK)** has already published on [digitalna.nsk.hr](https://digitalna.nsk.hr/).
+NSK Downloader is a desktop application designed to facilitate access to freely available and public-domain images that the **National and University Library in Zagreb (NSK)** has already published on [digitalna.nsk.hr](https://digitalna.nsk.hr/). The Python source code is also available.
 
-Enter an item ID or paste a catalogue link. The app displays the cover, title, author, publication details and other metadata. You can save the full-resolution JPEGs, create a PDF without recompressing them, or keep both.
+By entering an item ID or pasting an NSK catalogue link, users can retrieve the source’s bibliographic metadata, including its title, author and publication details. The application uses the International Image Interoperability Framework (IIIF) to download JPEG images at the full resolution provided by NSK and generate PDF files without image recompression, preserving the original image quality and page order.
 
 ## Download
 
